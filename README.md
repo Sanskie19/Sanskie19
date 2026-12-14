@@ -19,6 +19,16 @@ Aku mahasiswa Rekayasa Perangkat Lunak di Universitas Pendidikan Indonesia. Aku 
   <a href="https://github.com/Sanskie19/kuverval-praktikum-automated-testing"><img src="./testing.svg" width="49%" alt="Lab pengujian otomatis — Menguji login dan perhitungan nilai, lalu menjalankan tes otomatis lewat GitHub Actions. Python · Cypress · GitHub Actions"></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/Sanskie19/CardioStat"><img src="./cardiostat.svg" width="49%" alt="CardioStat — Menganalisis faktor risiko serangan jantung lewat uji statistik dan grafik interaktif dari data klinis. Python · Streamlit · Plotly"></a>
+  <a href="https://github.com/Sanskie19/LaperPoll"><img src="./laperpoll.svg" width="49%" alt="LaperPoll — Menemukan resep, mencatat stok bahan di kulkas digital, dan menyusun menu makan harian. Laravel · Blade · Tailwind CSS"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Sanskie19/Ebooking_Class"><img src="./ebooking.svg" width="49%" alt="Ebooking Class — Mengecek ketersediaan ruang kelas, mengajukan pemesanan, dan melihat jadwal lewat terminal. Python · MySQL · PrettyTable"></a>
+  <a href="https://github.com/Sanskie19/Website_Himatun_Ayat"><img src="./himatun.svg" width="49%" alt="Website Himatun Ayat — Menampilkan kegiatan Yayasan Himatun Ayat Bandung dan membantu donatur menyalurkan donasi secara digital. Laravel · Blade · Tailwind CSS"></a>
+</p>
+
 ## ✦ GitHub dalam angka
 
 1 Jan – 15 Des 2026 · 9 repo publik · 6 fork · 3 pengikut
@@ -32,4 +42,5 @@ Aku mahasiswa Rekayasa Perangkat Lunak di Universitas Pendidikan Indonesia. Aku 
 [✧ Lihat repo publik ↗](https://github.com/Sanskie19?tab=repositories)
 
 <sub>Ikon Blade kustom · Ikon lain dari [Devicon](https://github.com/devicons/devicon) · [Lisensi](./Devicon-LICENSE.txt)</sub>
+
 
