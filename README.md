@@ -43,5 +43,5 @@ Aku mahasiswa Rekayasa Perangkat Lunak di Universitas Pendidikan Indonesia. Aku 
 ## ✦ Connect with me
 
 <p align="center">
-  <img src="./instagram.svg" width="26%" alt="Instagram">&nbsp;&nbsp;&nbsp;<img src="./linkedin.svg" width="26%" alt="LinkedIn">&nbsp;&nbsp;&nbsp;<img src="./gmail.svg" width="26%" alt="Gmail">
+  <a href="https://www.instagram.com/sansk1e_/"><img src="./instagram.svg" width="26%" alt="Instagram"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/muhammad-ihsan-ansori-35b830351/"><img src="./linkedin.svg" width="26%" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;<a href="mailto:muhammadihsanansori2@gmail.com"><img src="./gmail.svg" width="26%" alt="Gmail"></a>
 </p>
