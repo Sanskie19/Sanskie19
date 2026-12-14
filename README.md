@@ -8,23 +8,16 @@ Aku mahasiswa Rekayasa Perangkat Lunak di Universitas Pendidikan Indonesia. Aku 
 
 <br clear="both">
 
-## ✦ Teknologi yang kupakai
+## ✦ Teknologi & alat yang kupakai
 
-![Teknologi yang kupakai](./tech.svg)
+![HTML5, CSS3, JavaScript, TypeScript, React, PHP, Laravel, Blade, Java, Python, C++, Cypress, Git, GitHub Actions, VS Code, Figma](./tech.svg)
 
 ## ✦ Proyek pilihan
 
-### [TaskFlow ↗](https://github.com/Sanskie19/Praktikum-JavaScript)
-
-Memperbaiki tombol navigasi, judul halaman, dan penghitung fitur di antarmuka manajemen proyek.
-
-HTML · CSS · JavaScript
-
-### [Lab pengujian otomatis ↗](https://github.com/Sanskie19/kuverval-praktikum-automated-testing)
-
-Menguji alur login dan perhitungan nilai, lalu menjalankan tes secara otomatis lewat GitHub Actions.
-
-Python · Cypress · GitHub Actions
+<p align="center">
+  <a href="https://github.com/Sanskie19/Praktikum-JavaScript"><img src="./taskflow.svg" width="49%" alt="TaskFlow — Memperbaiki navigasi, judul halaman, dan penghitung fitur di antarmuka manajemen proyek. HTML · CSS · JavaScript"></a>
+  <a href="https://github.com/Sanskie19/kuverval-praktikum-automated-testing"><img src="./testing.svg" width="49%" alt="Lab pengujian otomatis — Menguji login dan perhitungan nilai, lalu menjalankan tes otomatis lewat GitHub Actions. Python · Cypress · GitHub Actions"></a>
+</p>
 
 ## ✦ GitHub dalam angka
 
@@ -38,4 +31,5 @@ Python · Cypress · GitHub Actions
 
 [✧ Lihat repo publik ↗](https://github.com/Sanskie19?tab=repositories)
 
-<sub>Ikon dari [Devicon](https://github.com/devicons/devicon) · [Lisensi](./Devicon-LICENSE.txt)</sub>
+<sub>Ikon Blade kustom · Ikon lain dari [Devicon](https://github.com/devicons/devicon) · [Lisensi](./Devicon-LICENSE.txt)</sub>
+
