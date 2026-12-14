@@ -15,18 +15,15 @@ Aku mahasiswa Rekayasa Perangkat Lunak di Universitas Pendidikan Indonesia. Aku 
 ## ✦ Proyek pilihan
 
 <p align="center">
-  <a href="https://github.com/Sanskie19/CardioStat"><img src="./cardiostat.svg" width="49%" alt="CardioStat — Menganalisis faktor risiko serangan jantung lewat uji statistik dan grafik interaktif dari data klinis. Python · Streamlit · Plotly"></a>
-  <a href="https://github.com/Sanskie19/LaperPoll"><img src="./laperpoll.svg" width="49%" alt="LaperPoll — Menemukan resep, mencatat stok bahan di kulkas digital, dan menyusun menu makan harian. Laravel · Blade · Tailwind CSS"></a>
+  <a href="https://github.com/Sanskie19/CardioStat"><img src="./cardiostat.svg" width="46%" alt="CardioStat — Menganalisis faktor risiko serangan jantung lewat uji statistik dan grafik interaktif dari data klinis. Python · Streamlit · Plotly"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Sanskie19/LaperPoll"><img src="./laperpoll.svg" width="46%" alt="LaperPoll — Menemukan resep, mencatat stok bahan di kulkas digital, dan menyusun menu makan harian. Laravel · Blade · Tailwind CSS"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sanskie19/Ebooking_Class"><img src="./ebooking.svg" width="49%" alt="Ebooking Class — Mengecek ketersediaan ruang kelas, mengajukan pemesanan, dan melihat jadwal lewat terminal. Python · MySQL · PrettyTable"></a>
-  <a href="https://github.com/Sanskie19/Website_Himatun_Ayat"><img src="./himatun.svg" width="49%" alt="Website Himatun Ayat — Menampilkan kegiatan Yayasan Himatun Ayat Bandung dan membantu donatur menyalurkan donasi secara digital. Laravel · Blade · Tailwind CSS"></a>
+  <a href="https://github.com/Sanskie19/Ebooking_Class"><img src="./ebooking.svg" width="46%" alt="Ebooking Class — Mengecek ketersediaan ruang kelas, mengajukan pemesanan, dan melihat jadwal lewat terminal. Python · MySQL · PrettyTable"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Sanskie19/Website_Himatun_Ayat"><img src="./himatun.svg" width="46%" alt="Website Himatun Ayat — Menampilkan kegiatan Yayasan Himatun Ayat Bandung dan membantu donatur menyalurkan donasi secara digital. Laravel · Blade · Tailwind CSS"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sanskie19/Praktikum-JavaScript"><img src="./taskflow.svg" width="49%" alt="TaskFlow — Memperbaiki navigasi, judul halaman, dan penghitung fitur di antarmuka manajemen proyek. HTML · CSS · JavaScript"></a>
-  <a href="https://github.com/Sanskie19/kuverval-praktikum-automated-testing"><img src="./testing.svg" width="49%" alt="Lab pengujian otomatis — Menguji login dan perhitungan nilai, lalu menjalankan tes otomatis lewat GitHub Actions. Python · Cypress · GitHub Actions"></a>
+  <a href="https://github.com/Sanskie19/Praktikum-JavaScript"><img src="./taskflow.svg" width="46%" alt="TaskFlow — Memperbaiki navigasi, judul halaman, dan penghitung fitur di antarmuka manajemen proyek. HTML · CSS · JavaScript"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Sanskie19/kuverval-praktikum-automated-testing"><img src="./testing.svg" width="46%" alt="Lab pengujian otomatis — Menguji login dan perhitungan nilai, lalu menjalankan tes otomatis lewat GitHub Actions. Python · Cypress · GitHub Actions"></a>
 </p>
 
 ## ✦ GitHub dalam angka
@@ -43,4 +40,8 @@ Aku mahasiswa Rekayasa Perangkat Lunak di Universitas Pendidikan Indonesia. Aku 
 
 <sub>Ikon Blade kustom · Ikon lain dari [Devicon](https://github.com/devicons/devicon) · [Lisensi](./Devicon-LICENSE.txt)</sub>
 
+## ✦ Connect with me
 
+<p align="center">
+  <img src="./instagram.svg" width="26%" alt="Instagram">&nbsp;&nbsp;&nbsp;<img src="./linkedin.svg" width="26%" alt="LinkedIn">&nbsp;&nbsp;&nbsp;<img src="./gmail.svg" width="26%" alt="Gmail">
+</p>
