@@ -28,13 +28,13 @@ Aku mahasiswa Rekayasa Perangkat Lunak di Universitas Pendidikan Indonesia. Aku 
 
 ## ✦ GitHub dalam angka
 
-1 Jan – 31 Des 2026 · 9 repo publik · 6 fork · 4 pengikut
+1 Jan – 1 Jan 2027 · 9 repo publik · 6 fork · 4 pengikut
 
 ![Statistik kontribusi](./stats.svg)
 
 ### Jejak kontribusi
 
-![Kalender kontribusi GitHub 2026](./snake.svg)
+![Kalender kontribusi GitHub 2027](./snake.svg)
 
 [✧ Lihat repo publik ↗](https://github.com/Sanskie19?tab=repositories)
 
